@@ -6,7 +6,7 @@ Proyecto de Ciencia de Datos y *Machine Learning* orientado a la **predicción h
 
 ---
 
-## Resumen Ejecutivo
+## Resumen
 
 Con el crecimiento de la capacidad renovable instalada en España, los episodios de congestión de red y redespacho técnico a bajar (*curtailment*) representan un reto crítico para la operación del sistema eléctrico. Este proyecto construye un *pipeline* reproducible *end-to-end* sobre **33.600 horas consecutivas** (del `2023-01-01` al `2026-10-31` UTC) combinando datos del operador del sistema (**REE / ESIOS**) y observaciones meteorológicas de **5 nodos estratégicos de AEMET**:
 

@@ -1,0 +1,23 @@
+# Ciencia de datos y manipulación tabular
+numpy
+pandas
+pyarrow
+
+# Ingesta de APIs y configuración
+requests
+python-dotenv
+holidays
+
+# Machine Learning y serialización
+scikit-learn
+xgboost
+joblib
+
+# Explicabilidad y visualización
+shap
+matplotlib
+seaborn
+
+# Entorno Jupyter
+ipython
+jupyter

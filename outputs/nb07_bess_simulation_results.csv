@@ -1,0 +1,5 @@
+Estrategia,MWh Rescatados/año,Ciclos completos/año,Beneficio Neto (€/año),CO2 Evitado (t/año),Horas Falso Positivo
+Heuristico,971.2,336.5,423676.0,6225.5,1378
+Regresion,1635.9,46.4,131261.0,857.9,73
+Clasificacion,1651.4,68.8,157064.0,1273.3,159
+Oraculo,9097.1,154.0,624248.0,2848.3,0
